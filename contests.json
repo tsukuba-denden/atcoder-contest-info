@@ -78,7 +78,7 @@
         "start_time": "2026-11-28T21:00:00+09:00",
         "duration_min": 100,
         "rated_range": "~ 1999",
-        "status": "Upcoming"
+        "status": "Recent"
     },
     {
         "name_ja": "YCPC 2026",
@@ -519,15 +519,6 @@
         "start_time": "2026-07-31T19:00:00+09:00",
         "duration_min": 14400,
         "rated_range": "All",
-        "status": "Recent"
-    },
-    {
-        "name_ja": "AtCoder Beginner Contest 468",
-        "name_en": "AtCoder Beginner Contest 468",
-        "url": "https://atcoder.jp/contests/abc468",
-        "start_time": "2026-07-25T21:00:00+09:00",
-        "duration_min": 100,
-        "rated_range": "~ 1999",
         "status": "Recent"
     }
 ]
