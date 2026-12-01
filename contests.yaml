@@ -55,6 +55,13 @@
   duration_min: 240
   rated_range: All
   status: Recent
+- name_ja: JOI 2026/2027 二次予選  過去問
+  name_en: ''
+  url: https://atcoder.jp/contests/joi2027yo2
+  start_time: '2026-11-29T13:00:00+09:00'
+  duration_min: 180
+  rated_range: null
+  status: Recent
 - name_ja: AtCoder Beginner Contest 486
   name_en: AtCoder Beginner Contest 486
   url: https://atcoder.jp/contests/abc486
@@ -384,13 +391,6 @@
   name_en: JPRS Programming Contest 2026#2 (AtCoder Beginner Contest 470)
   url: https://atcoder.jp/contests/abc470
   start_time: '2026-08-08T21:00:00+09:00'
-  duration_min: 100
-  rated_range: ~ 1999
-  status: Recent
-- name_ja: AtCoder Beginner Contest 469
-  name_en: AtCoder Beginner Contest 469
-  url: https://atcoder.jp/contests/abc469
-  start_time: '2026-08-01T21:00:00+09:00'
   duration_min: 100
   rated_range: ~ 1999
   status: Recent
