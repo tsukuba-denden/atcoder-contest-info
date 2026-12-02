@@ -12,12 +12,26 @@
   duration_min: 180
   rated_range: 2400 ~
   status: Upcoming
+- name_ja: AtCoder Beginner Contest 491
+  name_en: AtCoder Beginner Contest 491
+  url: https://atcoder.jp/contests/abc491
+  start_time: '2027-01-02T21:00:00+09:00'
+  duration_min: 100
+  rated_range: ~ 1999
+  status: Upcoming
 - name_ja: AtCoder Grand Contest 081
   name_en: AtCoder Grand Contest 081
   url: https://atcoder.jp/contests/agc081
   start_time: '2026-12-27T21:00:00+09:00'
   duration_min: 180
   rated_range: 2400 ~
+  status: Upcoming
+- name_ja: AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)
+  name_en: AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)
+  url: https://atcoder.jp/contests/abc490
+  start_time: '2026-12-26T21:00:00+09:00'
+  duration_min: 100
+  rated_range: ~ 1999
   status: Upcoming
 - name_ja: ユニークビジョンプログラミングコンテスト2026 クリスマス（AtCoder Beginner Contest 489）
   name_en: UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest
