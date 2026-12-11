@@ -12,6 +12,13 @@
   duration_min: 180
   rated_range: 2400 ~
   status: Upcoming
+- name_ja: ALGO ARTIS プログラミングコンテスト2027 新春（AtCoder Regular Contest-- 235）
+  name_en: ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）
+  url: https://atcoder.jp/contests/arc235
+  start_time: '2027-01-10T21:00:00+09:00'
+  duration_min: 120
+  rated_range: 800 ~ 2399
+  status: Upcoming
 - name_ja: AtCoder Beginner Contest 491
   name_en: AtCoder Beginner Contest 491
   url: https://atcoder.jp/contests/abc491
@@ -61,6 +68,20 @@
   start_time: '2026-12-12T21:00:00+09:00'
   duration_min: 100
   rated_range: ~ 1999
+  status: Upcoming
+- name_ja: HACK TO THE FUTURE 2027 10回目記念特別本選
+  name_en: ''
+  url: https://atcoder.jp/contests/future-contest-2027-final
+  start_time: '2026-12-12T10:30:00+09:00'
+  duration_min: 360
+  rated_range: null
+  status: Upcoming
+- name_ja: HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト
+  name_en: HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト
+  url: https://atcoder.jp/contests/future-contest-2027-final-open
+  start_time: '2026-12-12T10:30:00+09:00'
+  duration_min: 360
+  rated_range: null
   status: Upcoming
 - name_ja: AtCoder Beginner Contest 487
   name_en: AtCoder Beginner Contest 487
