@@ -90,22 +90,22 @@
         "status": "Upcoming"
     },
     {
-        "name_ja": "HACK TO THE FUTURE 2027 10回目記念特別本選",
-        "name_en": "",
-        "url": "https://atcoder.jp/contests/future-contest-2027-final",
-        "start_time": "2026-12-12T10:30:00+09:00",
-        "duration_min": 360,
-        "rated_range": null,
-        "status": "Upcoming"
-    },
-    {
         "name_ja": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
         "name_en": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
         "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
         "start_time": "2026-12-12T10:30:00+09:00",
         "duration_min": 360,
         "rated_range": null,
-        "status": "Upcoming"
+        "status": "Recent"
+    },
+    {
+        "name_ja": "HACK TO THE FUTURE 2027 10回目記念特別本選",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/future-contest-2027-final",
+        "start_time": "2026-12-12T10:30:00+09:00",
+        "duration_min": 360,
+        "rated_range": null,
+        "status": "Recent"
     },
     {
         "name_ja": "AtCoder Beginner Contest 487",
@@ -537,24 +537,6 @@
         "start_time": "2026-08-15T21:00:00+09:00",
         "duration_min": 100,
         "rated_range": "~ 1999",
-        "status": "Recent"
-    },
-    {
-        "name_ja": "ユニークビジョンプログラミングコンテスト2026 夏（AtCoder Regular Contest 226）",
-        "name_en": "UNIQUE VISION Programming Contest 2026 Summer (AtCoder Regular Contest 226)",
-        "url": "https://atcoder.jp/contests/arc226",
-        "start_time": "2026-08-09T21:00:00+09:00",
-        "duration_min": 120,
-        "rated_range": "1200 ~ 2799",
-        "status": "Recent"
-    },
-    {
-        "name_ja": "RECRUIT 日本橋ハーフマラソン 2026夏（AtCoder Heuristic Contest 069）",
-        "name_en": "RECRUIT Nihonbashi Half Marathon 2026 Summer (AtCoder Heuristic Contest 069)",
-        "url": "https://atcoder.jp/contests/ahc069",
-        "start_time": "2026-07-31T19:00:00+09:00",
-        "duration_min": 14400,
-        "rated_range": "All",
         "status": "Recent"
     }
 ]
