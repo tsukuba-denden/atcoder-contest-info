@@ -68,7 +68,7 @@
   start_time: '2026-12-12T21:00:00+09:00'
   duration_min: 100
   rated_range: ~ 1999
-  status: Upcoming
+  status: Recent
 - name_ja: HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト
   name_en: HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト
   url: https://atcoder.jp/contests/future-contest-2027-final-open
@@ -413,11 +413,4 @@
   start_time: '2026-08-16T21:00:00+09:00'
   duration_min: 120
   rated_range: 1200 ~ 2799
-  status: Recent
-- name_ja: AtCoder Beginner Contest 471
-  name_en: AtCoder Beginner Contest 471
-  url: https://atcoder.jp/contests/abc471
-  start_time: '2026-08-15T21:00:00+09:00'
-  duration_min: 100
-  rated_range: ~ 1999
   status: Recent
