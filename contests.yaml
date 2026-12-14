@@ -1,3 +1,10 @@
+- name_ja: 第四回マスターズ選手権-予選-
+  name_en: The 4th Masters Championship-qual-
+  url: https://atcoder.jp/contests/masters2027-qual
+  start_time: '2027-02-28T13:00:00+09:00'
+  duration_min: 360
+  rated_range: null
+  status: Upcoming
 - name_ja: AtCoder Grand Contest 083
   name_en: AtCoder Grand Contest 083
   url: https://atcoder.jp/contests/agc083
@@ -61,7 +68,7 @@
   start_time: '2026-12-13T21:00:00+09:00'
   duration_min: 180
   rated_range: 2400 ~
-  status: Upcoming
+  status: Recent
 - name_ja: AtCoder Beginner Contest 488
   name_en: AtCoder Beginner Contest 488
   url: https://atcoder.jp/contests/abc488
@@ -406,11 +413,4 @@
   start_time: '2026-08-22T21:00:00+09:00'
   duration_min: 100
   rated_range: ~ 1999
-  status: Recent
-- name_ja: AtCoder Regular Contest 227
-  name_en: AtCoder Regular Contest 227
-  url: https://atcoder.jp/contests/arc227
-  start_time: '2026-08-16T21:00:00+09:00'
-  duration_min: 120
-  rated_range: 1200 ~ 2799
   status: Recent
