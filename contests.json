@@ -81,12 +81,48 @@
         "status": "Upcoming"
     },
     {
+        "name_ja": "Xmas Contest 2026",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/xmascon26",
+        "start_time": "2026-12-24T20:00:00+09:00",
+        "duration_min": 180,
+        "rated_range": null,
+        "status": "Upcoming"
+    },
+    {
         "name_ja": "ユニークビジョンプログラミングコンテスト2026 クリスマス（AtCoder Beginner Contest 489）",
         "name_en": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
         "url": "https://atcoder.jp/contests/abc489",
         "start_time": "2026-12-20T21:00:00+09:00",
         "duration_min": 100,
         "rated_range": "~ 1999",
+        "status": "Upcoming"
+    },
+    {
+        "name_ja": "第三回 AtCoder Japan Open Algorithm -決勝-",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/ajo2026algo-final",
+        "start_time": "2026-12-19T09:30:00+09:00",
+        "duration_min": 240,
+        "rated_range": null,
+        "status": "Upcoming"
+    },
+    {
+        "name_ja": "第三回 AtCoder Japan Open Heuristic -決勝-",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/ajo2026heuristic-final",
+        "start_time": "2026-12-19T09:30:00+09:00",
+        "duration_min": 420,
+        "rated_range": null,
+        "status": "Upcoming"
+    },
+    {
+        "name_ja": "第三回 AtCoder Japan Open Algorithm -決勝-（オープンコンテスト）",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/ajo2026algo-final-open",
+        "start_time": "2026-12-19T09:30:00+09:00",
+        "duration_min": 240,
+        "rated_range": null,
         "status": "Upcoming"
     },
     {
