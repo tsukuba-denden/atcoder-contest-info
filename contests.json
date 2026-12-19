@@ -99,22 +99,13 @@
         "status": "Upcoming"
     },
     {
-        "name_ja": "第三回 AtCoder Japan Open Algorithm -決勝-",
-        "name_en": "",
-        "url": "https://atcoder.jp/contests/ajo2026algo-final",
-        "start_time": "2026-12-19T09:30:00+09:00",
-        "duration_min": 240,
-        "rated_range": null,
-        "status": "Upcoming"
-    },
-    {
         "name_ja": "第三回 AtCoder Japan Open Heuristic -決勝-",
         "name_en": "",
         "url": "https://atcoder.jp/contests/ajo2026heuristic-final",
         "start_time": "2026-12-19T09:30:00+09:00",
         "duration_min": 420,
         "rated_range": null,
-        "status": "Upcoming"
+        "status": "Recent"
     },
     {
         "name_ja": "第三回 AtCoder Japan Open Algorithm -決勝-（オープンコンテスト）",
@@ -123,7 +114,16 @@
         "start_time": "2026-12-19T09:30:00+09:00",
         "duration_min": 240,
         "rated_range": null,
-        "status": "Upcoming"
+        "status": "Recent"
+    },
+    {
+        "name_ja": "第三回 AtCoder Japan Open Algorithm -決勝-",
+        "name_en": "",
+        "url": "https://atcoder.jp/contests/ajo2026algo-final",
+        "start_time": "2026-12-19T09:30:00+09:00",
+        "duration_min": 240,
+        "rated_range": null,
+        "status": "Recent"
     },
     {
         "name_ja": "AtCoder Grand Contest 080",
@@ -544,33 +544,6 @@
         "name_en": "AtCoder Beginner Contest 473",
         "url": "https://atcoder.jp/contests/abc473",
         "start_time": "2026-08-29T21:00:00+09:00",
-        "duration_min": 100,
-        "rated_range": "~ 1999",
-        "status": "Recent"
-    },
-    {
-        "name_ja": "第13回 Asprova プログラミングコンテスト（AtCoder Heuristic Contest 070）",
-        "name_en": "13th Asprova Programming Contest（AtCoder Heuristic Contest 070）",
-        "url": "https://atcoder.jp/contests/ahc070",
-        "start_time": "2026-08-29T15:00:00+09:00",
-        "duration_min": 240,
-        "rated_range": "All",
-        "status": "Recent"
-    },
-    {
-        "name_ja": "第七回日本最強プログラマー学生選手権 -決勝-",
-        "name_en": "",
-        "url": "https://atcoder.jp/contests/jsc2026-final",
-        "start_time": "2026-08-23T14:10:00+09:00",
-        "duration_min": 180,
-        "rated_range": null,
-        "status": "Recent"
-    },
-    {
-        "name_ja": "AtCoder Talent Quest 〜 今から28卒には脱出してもらいます〜予選（AtCoder Beginner Contest 472）",
-        "name_en": "AtCoder Beginner Contest 472",
-        "url": "https://atcoder.jp/contests/abc472",
-        "start_time": "2026-08-22T21:00:00+09:00",
         "duration_min": 100,
         "rated_range": "~ 1999",
         "status": "Recent"
