@@ -27,6 +27,15 @@
         "status": "Upcoming"
     },
     {
+        "name_ja": "AAL Contest 002: インタラクティブ 24 題",
+        "name_en": "AAL Contest 002: Interactive 24",
+        "url": "https://atcoder.jp/contests/aalc002",
+        "start_time": "2027-01-11T13:00:00+09:00",
+        "duration_min": 360,
+        "rated_range": null,
+        "status": "Upcoming"
+    },
+    {
         "name_ja": "ALGO ARTIS プログラミングコンテスト2027 新春（AtCoder Regular Contest-- 235）",
         "name_en": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
         "url": "https://atcoder.jp/contests/arc235",
