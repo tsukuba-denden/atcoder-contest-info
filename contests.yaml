@@ -74,7 +74,7 @@
   start_time: '2026-12-24T20:00:00+09:00'
   duration_min: 180
   rated_range: null
-  status: Upcoming
+  status: Recent
 - name_ja: ユニークビジョンプログラミングコンテスト2026 クリスマス（AtCoder Beginner Contest 489）
   name_en: UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest
     489)
@@ -420,11 +420,4 @@
   start_time: '2026-09-05T21:00:00+09:00'
   duration_min: 120
   rated_range: 800 ~ 2399
-  status: Recent
-- name_ja: AtCoder Regular Contest++ 228
-  name_en: AtCoder Regular Contest++ 228
-  url: https://atcoder.jp/contests/arc228
-  start_time: '2026-08-30T21:00:00+09:00'
-  duration_min: 150
-  rated_range: 1600 ~ 2999
   status: Recent
