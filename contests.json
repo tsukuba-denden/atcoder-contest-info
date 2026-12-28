@@ -54,6 +54,15 @@
         "status": "Upcoming"
     },
     {
+        "name_ja": "AtCoder Heuristic Contest 077",
+        "name_en": "AtCoder Heuristic Contest 077",
+        "url": "https://atcoder.jp/contests/ahc077",
+        "start_time": "2027-01-09T15:00:00+09:00",
+        "duration_min": 240,
+        "rated_range": "All",
+        "status": "Upcoming"
+    },
+    {
         "name_ja": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
         "name_en": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
         "url": "https://atcoder.jp/contests/abc491",
@@ -69,7 +78,7 @@
         "start_time": "2026-12-27T21:00:00+09:00",
         "duration_min": 180,
         "rated_range": "2400 ~",
-        "status": "Upcoming"
+        "status": "Recent"
     },
     {
         "name_ja": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
@@ -510,15 +519,6 @@
         "start_time": "2026-09-12T14:00:00+09:00",
         "duration_min": 80,
         "rated_range": null,
-        "status": "Recent"
-    },
-    {
-        "name_ja": "第七回日本最強プログラマー学生選手権～Advance～",
-        "name_en": "第七回日本最強プログラマー学生選手権～Advance～",
-        "url": "https://atcoder.jp/contests/jsc2026advance-final",
-        "start_time": "2026-09-06T13:10:00+09:00",
-        "duration_min": 100,
-        "rated_range": "~ 1999",
         "status": "Recent"
     }
 ]
